@@ -1,12 +1,4 @@
-<div align="center">
 
-<img src="./assets/clawd-8bit.svg" alt="Clawd, la mascota de Claude Code, en pixel art de 8 bits" width="100%" />
-
-# ¡Hola! Soy Victor 👾
-
-**Construyo software con café, curiosidad y Claude Code.**
-
-</div>
 
 <div align="center">
 
